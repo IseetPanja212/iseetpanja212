@@ -20,6 +20,12 @@ Drop in a Primavera P6 schedule and get the DCMA 14-point assessment, with the a
 **[Paste Guard](https://iseetpanja212.github.io/paste-guard/)** · [code](https://github.com/IseetPanja212/paste-guard)
 A Chrome extension that hides client names, emails, phone numbers and API keys before you paste into ChatGPT, Claude or Gemini, then shows you the real values in the reply. Uses pattern rules, your own list, and optionally the AI model on your own computer to find names. A Python companion scrubs CSV and text files the same way.
 
+**[Model Fit Planner](https://iseetpanja212.github.io/model-fit-planner/)** · [code](https://github.com/IseetPanja212/model-fit-planner)
+Pick a local AI model file and see whether it will run on your computer and how fast. It reads the GGUF header in the browser, even for a 200 GB file, then plans where the model would sit across GPU, RAM and SSD for four ways of running it, including Magnitude-style expert streaming. Its file reader is tested against the official llama.cpp library.
+
+**[Local Engine Showdown](https://github.com/IseetPanja212/local-engine-showdown)**
+A Python benchmark that gives LM Studio, Ollama, Magnitude and llama.cpp the same prompts and measures writing speed, time to first token and memory, then scores answer quality with rule-based checks instead of an AI judge. Writes an HTML report with charts, plus Excel and CSV.
+
 ### CDF projects I've overseen
 
 - [Banking marketing campaign analytics](https://github.com/Community-Dreams-Foundation-ProjectPool/banking-marketing-campaign-analytics): Streamlit dashboard on campaign conversion by channel, segment and month
