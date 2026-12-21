@@ -14,6 +14,9 @@ A free tool that tells recruiters in plain English whether a candidate on a US v
 **[RAID Log Builder](https://iseetpanja212.github.io/raid-log-builder/)** · [code](https://github.com/IseetPanja212/raid-log-builder)
 Paste meeting notes and get a log of risks, assumptions, issues, decisions and actions with owners and due dates. The AI runs on your own computer through LM Studio or Ollama, so confidential notes never go to a cloud service. Every item shows the line from the notes it came from, and anything the model can't back up gets flagged.
 
+**[Schedule Health Check](https://iseetpanja212.github.io/schedule-health-check/)** · [code](https://github.com/IseetPanja212/schedule-health-check)
+Drop in a Primavera P6 schedule and get the DCMA 14-point assessment, with the activities behind every failed check and how to fix them. Includes its own critical path engine for the critical path test, and an Excel report for schedule reviews. Runs in the browser, so the schedule is never uploaded.
+
 ### CDF projects I've overseen
 
 - [Banking marketing campaign analytics](https://github.com/Community-Dreams-Foundation-ProjectPool/banking-marketing-campaign-analytics): Streamlit dashboard on campaign conversion by channel, segment and month
