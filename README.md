@@ -8,4 +8,4 @@ I turn messy operational data into decisions people actually act on — scheduli
 
 **Toolbox:** Python · SQL · Tableau · Power BI · Primavera P6 · Jira · Excel/Power Query
 
-📍 Jersey City, NJ · [LinkedIn](YOUR-LINKEDIN-URL) · iseetpanja.work@gmail.com
+📍 New York City, NY · [LinkedIn](YOUR-LINKEDIN-URL) · iseetpanja.work@gmail.com
