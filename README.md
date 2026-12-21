@@ -11,6 +11,9 @@ The work I like most is taking messy operational data and turning it into someth
 **[Kibali](https://iseetpanja212.github.io/kibali/)** · [code](https://github.com/IseetPanja212/kibali)
 A free tool that tells recruiters in plain English whether a candidate on a US visa or work permit can start, for how long, and what sponsorship would cost. It runs entirely in the browser, reads visa cards with on-device OCR, and pulls from public Department of Labor wage and H-1B filing data. There's also a Chrome side panel so recruiters can use it next to their ATS.
 
+**[RAID Log Builder](https://iseetpanja212.github.io/raid-log-builder/)** · [code](https://github.com/IseetPanja212/raid-log-builder)
+Paste meeting notes and get a log of risks, assumptions, issues, decisions and actions with owners and due dates. The AI runs on your own computer through LM Studio or Ollama, so confidential notes never go to a cloud service. Every item shows the line from the notes it came from, and anything the model can't back up gets flagged.
+
 ### CDF projects I've overseen
 
 - [Banking marketing campaign analytics](https://github.com/Community-Dreams-Foundation-ProjectPool/banking-marketing-campaign-analytics): Streamlit dashboard on campaign conversion by channel, segment and month
