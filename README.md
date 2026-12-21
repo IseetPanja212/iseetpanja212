@@ -1,11 +1,25 @@
-### Iseet Panja
+## Hi, I'm Iseet
 
-MS Business Analytics (UMass Amherst) · PM / Business Analyst
+I'm a project manager and business analyst based in New York City. I hold an M.S. in Business Analytics from UMass Amherst and the CAPM certification.
 
-I turn messy operational data into decisions people actually act on — scheduling, resource forecasting, and workforce demand analysis.
+Right now I lead project delivery at [Community Dreams Foundation](https://github.com/Community-Dreams-Foundation-ProjectPool), a nonprofit where volunteer teams build tech and analytics projects. I run a 14-project portfolio across Agile and DevOps teams and support our QA and UAT platforms. Before that I did analytics consulting at George Read & Company.
 
-**Live project:** [Kibali](https://iseetpanja212.github.io/kibali) — decodes visa wage-level data into something a non-technical stakeholder can read.
+The work I like most is taking messy operational data and turning it into something a team can act on: schedules, resource forecasts, workforce demand, cost and variance tracking.
 
-**Toolbox:** Python · SQL · Tableau · Power BI · Primavera P6 · Jira · Excel/Power Query
+### Things I've built
 
-📍 New York City, NY · [LinkedIn](YOUR-LINKEDIN-URL) · iseetpanja.work@gmail.com
+**[Kibali](https://iseetpanja212.github.io/kibali/)** · [code](https://github.com/IseetPanja212/kibali)
+A free tool that tells recruiters in plain English whether a candidate on a US visa or work permit can start, for how long, and what sponsorship would cost. It runs entirely in the browser, reads visa cards with on-device OCR, and pulls from public Department of Labor wage and H-1B filing data. There's also a Chrome side panel so recruiters can use it next to their ATS.
+
+### CDF projects I've overseen
+
+- [Banking marketing campaign analytics](https://github.com/Community-Dreams-Foundation-ProjectPool/banking-marketing-campaign-analytics): Streamlit dashboard on campaign conversion by channel, segment and month
+- [Household energy consumption analytics](https://github.com/Community-Dreams-Foundation-ProjectPool/household-energy-consumption-analytics): two million smart-meter readings turned into a dashboard a regular customer can read
+
+### Tools I use
+
+Python, SQL, Tableau, Power BI, Excel and Power Query, Primavera P6, Jira
+
+### Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/iseetpanja/) · iseetpanja.work@gmail.com
