@@ -17,6 +17,9 @@ Paste meeting notes and get a log of risks, assumptions, issues, decisions and a
 **[Schedule Health Check](https://iseetpanja212.github.io/schedule-health-check/)** · [code](https://github.com/IseetPanja212/schedule-health-check)
 Drop in a Primavera P6 schedule and get the DCMA 14-point assessment, with the activities behind every failed check and how to fix them. Includes its own critical path engine for the critical path test, and an Excel report for schedule reviews. Runs in the browser, so the schedule is never uploaded.
 
+**[Paste Guard](https://iseetpanja212.github.io/paste-guard/)** · [code](https://github.com/IseetPanja212/paste-guard)
+A Chrome extension that hides client names, emails, phone numbers and API keys before you paste into ChatGPT, Claude or Gemini, then shows you the real values in the reply. Uses pattern rules, your own list, and optionally the AI model on your own computer to find names.
+
 ### CDF projects I've overseen
 
 - [Banking marketing campaign analytics](https://github.com/Community-Dreams-Foundation-ProjectPool/banking-marketing-campaign-analytics): Streamlit dashboard on campaign conversion by channel, segment and month
