@@ -23,10 +23,28 @@ A Chrome extension that hides client names, emails, phone numbers and API keys b
 **[Dyno](https://iseetpanja212.github.io/dyno/)** · [code](https://github.com/IseetPanja212/dyno)
 Tells you if a local AI model will run on your computer and how fast, before you download it. Then it tests the model for real in LM Studio, Ollama or llama.cpp, explains the results in plain English, and learns from them: a small Bayesian regression corrects later predictions, and only when it beats the plain guess on tests it hasn't seen. Windows app, website and Python command-line tool.
 
-### CDF projects I've overseen
+### CDF projects I oversee
+
+Volunteer teams build these, and I oversee delivery. Two are public so far:
 
 - [Banking marketing campaign analytics](https://github.com/Community-Dreams-Foundation-ProjectPool/banking-marketing-campaign-analytics): Streamlit dashboard on campaign conversion by channel, segment and month
 - [Household energy consumption analytics](https://github.com/Community-Dreams-Foundation-ProjectPool/household-energy-consumption-analytics): two million smart-meter readings turned into a dashboard a regular customer can read
+
+The rest are in private repositories:
+
+**Dashboards and data**
+- E-commerce customer and sales dashboard: automated insights from online store data
+- Global disease trends dashboard
+- Open data quality checker: a consistent, automated way to check the quality of CSV files
+
+**AI tools**
+- AI document information extractor: a prototype that pulls the details out of invoices
+- AI data dictionary generator: drafts documentation for a dataset, for a person to review and refine
+- Agentic AI Identity Guard
+
+**Quality and hardware**
+- Sentinel: a workflow for QA and user acceptance testing
+- Electronics sensor monitoring prototype, built on open source
 
 ### Tools I use
 
