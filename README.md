@@ -20,11 +20,8 @@ Drop in a Primavera P6 schedule and get the DCMA 14-point assessment, with the a
 **[Veil](https://iseetpanja212.github.io/veil/)** · [code](https://github.com/IseetPanja212/veil)
 A Chrome extension that hides client names, emails, phone numbers and API keys before you paste into ChatGPT, Claude or Gemini, then shows you the real values in the reply. Uses pattern rules, your own list, and optionally the AI model on your own computer to find names. A Python companion scrubs CSV and text files the same way.
 
-**[Headroom](https://iseetpanja212.github.io/headroom/)** · [code](https://github.com/IseetPanja212/headroom)
-Pick a local AI model file and see whether it will run on your computer and how fast. It reads the GGUF header in the browser, even for a 200 GB file, then plans where the model would sit across GPU, RAM and SSD for four ways of running it, including Magnitude-style expert streaming. Its file reader is tested against the official llama.cpp library.
-
-**[Dyno](https://github.com/IseetPanja212/dyno)**
-A Python benchmark that gives LM Studio, Ollama, Magnitude and llama.cpp the same prompts and measures writing speed, time to first token and memory, then scores answer quality with rule-based checks instead of an AI judge. Writes an HTML report with charts, plus Excel and CSV.
+**[Dyno](https://iseetpanja212.github.io/dyno/)** · [code](https://github.com/IseetPanja212/dyno)
+Tells you if a local AI model will run on your computer and how fast, before you download it. Then it tests the model for real in LM Studio, Ollama or llama.cpp, explains the results in plain English, and learns from them: a small Bayesian regression corrects later predictions, and only when it beats the plain guess on tests it hasn't seen. Windows app, website and Python command-line tool.
 
 ### CDF projects I've overseen
 
