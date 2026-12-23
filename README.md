@@ -1,5 +1,7 @@
 ## Hi, I'm Iseet
 
+**[See my portfolio](https://iseetpanja212.github.io/)**
+
 I'm a project manager and business analyst based in Jersey City, New Jersey. I hold an M.S. in Business Analytics from UMass Amherst and the CAPM certification.
 
 Right now I lead project delivery at [Community Dreams Foundation](https://github.com/Community-Dreams-Foundation-ProjectPool), a nonprofit where volunteer teams build tech and analytics projects. I oversee 14 to 16 Agile and DevOps projects at a time, and on-time delivery has gone from 62% to about 88%. Before that I did analytics consulting at George Read & Company.
@@ -61,4 +63,4 @@ Primavera P6, Microsoft Project, Excel and Power Query, Tableau, Power BI, Pytho
 
 ### Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/iseetpanja/) · iseetpanja.work@gmail.com
+[Portfolio](https://iseetpanja212.github.io/) · [LinkedIn](https://www.linkedin.com/in/iseetpanja/) · iseetpanja.work@gmail.com
