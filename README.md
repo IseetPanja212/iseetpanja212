@@ -1,8 +1,8 @@
 ## Hi, I'm Iseet
 
-I'm a project manager and business analyst based in New York City. I hold an M.S. in Business Analytics from UMass Amherst and the CAPM certification.
+I'm a project manager and business analyst based in Jersey City, New Jersey. I hold an M.S. in Business Analytics from UMass Amherst and the CAPM certification.
 
-Right now I lead project delivery at [Community Dreams Foundation](https://github.com/Community-Dreams-Foundation-ProjectPool), a nonprofit where volunteer teams build tech and analytics projects. I run a 14-project portfolio across Agile and DevOps teams and support our QA and UAT platforms. Before that I did analytics consulting at George Read & Company.
+Right now I lead project delivery at [Community Dreams Foundation](https://github.com/Community-Dreams-Foundation-ProjectPool), a nonprofit where volunteer teams build tech and analytics projects. I oversee 14 to 16 Agile and DevOps projects at a time, and on-time delivery has gone from 62% to about 88%. Before that I did analytics consulting at George Read & Company.
 
 The work I like most is taking messy operational data and turning it into something a team can act on: schedules, resource forecasts, workforce demand, cost and variance tracking.
 
@@ -57,7 +57,7 @@ The rest are in private repositories:
 
 ### Tools I use
 
-Python, SQL, Tableau, Power BI, Excel and Power Query, Primavera P6, Jira
+Primavera P6, Microsoft Project, Excel and Power Query, Tableau, Power BI, Python, SQL, Jira, Airtable, Smartsheet
 
 ### Get in touch
 
