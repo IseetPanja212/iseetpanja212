@@ -23,6 +23,15 @@ A Chrome extension that hides client names, emails, phone numbers and API keys b
 **[Dyno](https://iseetpanja212.github.io/dyno/)** · [code](https://github.com/IseetPanja212/dyno)
 Tells you if a local AI model will run on your computer and how fast, before you download it. Then it tests the model for real in LM Studio, Ollama or llama.cpp, explains the results in plain English, and learns from them: a small Bayesian regression corrects later predictions, and only when it beats the plain guess on tests it hasn't seen. Windows app, website and Python command-line tool.
 
+### Data projects
+
+- **[Airbnb prices in Rome](https://github.com/IseetPanja212/airbnb-price-prediction)**: nine models that predict the nightly price from listing details and guest reviews. Team project. Python, XGBoost, Hugging Face
+- **[Revolut's growth](https://github.com/IseetPanja212/revolut-analysis)**: five years of accounts and UK card spending, in a report and a notebook. Team project. Python
+- **[Who will buy a membership?](https://github.com/IseetPanja212/superstore-campaign-model)**: picks 35 customers to call, and 27 of them buy. Python, scikit-learn
+- **[Spotify dashboard](https://github.com/IseetPanja212/spotify-dashboard)**: 4,307 popular songs by release date, streams and Shazam searches. Power BI, DAX, Python
+- **[King County house sales](https://github.com/IseetPanja212/house-sales-dashboard)**: 21,060 sales by map, date, price and condition. Tableau
+- **[Location Logic](https://github.com/IseetPanja212/location-logic)**: compare US states before you move. Excel, Power Query, VBA
+
 ### CDF projects I oversee
 
 Volunteer teams build these, and I oversee delivery. Two are public so far:
