@@ -13,16 +13,16 @@ The work I like most is taking messy operational data and turning it into someth
 **[Kibali](https://iseetpanja212.github.io/kibali/)** · [code](https://github.com/IseetPanja212/kibali)
 A free tool that tells recruiters in plain English whether a candidate on a US visa or work permit can start, for how long, and what sponsorship would cost. It runs entirely in the browser, reads visa cards with on-device OCR, and pulls from public Department of Labor wage and H-1B filing data. There's also a Chrome side panel so recruiters can use it next to their ATS.
 
-**[Debrief](https://iseetpanja212.github.io/debrief/)** · [code](https://github.com/IseetPanja212/debrief)
+**[Debrief](https://iseetpanja212.github.io/debrief/)** · [Microsoft Store](https://apps.microsoft.com/detail/9N9KPC76TPDZ) · [code](https://github.com/IseetPanja212/debrief)
 Paste meeting notes and get a log of risks, assumptions, issues, decisions and actions with owners and due dates. The AI runs on your own computer through LM Studio or Ollama, so confidential notes never go to a cloud service. Every item shows the line from the notes it came from, and anything the model can't back up gets flagged. A Python batch mode turns a whole folder of notes into one Excel log.
 
-**[Keystone](https://iseetpanja212.github.io/keystone/)** · [code](https://github.com/IseetPanja212/keystone)
+**[Keystone](https://iseetpanja212.github.io/keystone/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NBTJ1FRGWX7) · [code](https://github.com/IseetPanja212/keystone)
 Drop in a Primavera P6 schedule and get the DCMA 14-point assessment, with the activities behind every failed check and how to fix them. Includes its own critical path engine for the critical path test, and an Excel report for schedule reviews. Runs in the browser, so the schedule is never uploaded. Also ships as a Python package and command-line tool, with a test that keeps its results identical to the web version.
 
-**[Veil](https://iseetpanja212.github.io/veil/)** · [code](https://github.com/IseetPanja212/veil)
+**[Veil](https://iseetpanja212.github.io/veil/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NB2X6P76F3V) · [code](https://github.com/IseetPanja212/veil)
 A Chrome extension that hides client names, emails, phone numbers and API keys before you paste into ChatGPT, Claude or Gemini, then shows you the real values in the reply. Uses pattern rules, your own list, and optionally the AI model on your own computer to find names. A Python companion scrubs CSV and text files the same way.
 
-**[Dyno](https://iseetpanja212.github.io/dyno/)** · [code](https://github.com/IseetPanja212/dyno)
+**[Dyno](https://iseetpanja212.github.io/dyno/)** · [Microsoft Store](https://apps.microsoft.com/detail/9N5XXKQ1FF55) · [code](https://github.com/IseetPanja212/dyno)
 Tells you if a local AI model will run on your computer and how fast, before you download it. Then it tests the model for real in LM Studio, Ollama or llama.cpp, explains the results in plain English, and learns from them: a small Bayesian regression corrects later predictions, and only when it beats the plain guess on tests it hasn't seen. Windows app, website and Python command-line tool.
 
 ### Data projects
